@@ -18,4 +18,18 @@ Code can remain in its original personal, project or lab repository. Links do no
 
 ## Registered resources
 
-No resources registered yet. Each entry will include a name, repository link, scientific purpose, maintainer and research area. Language, publication and maintenance status can be added when available.
+### Fire and disturbance ecology / Landscape ecology and spatial analysis
+
+#### [medLDM — Mediterranean Landscape Dynamic Model](https://github.com/nuaquilue/medLDM)
+
+R package for spatially explicit simulation of wildfires, land-cover change, forest management and vegetation dynamics. The model is initialized for Catalonia and calibrated at 1 ha spatial resolution with annual time steps.
+
+- **Repository owner:** Núria Aquilué ([nuaquilue](https://github.com/nuaquilue))
+- **Language:** R
+- **Hosting:** External repository
+- **Installation and scientific references:** [Original package documentation](https://github.com/nuaquilue/medLDM#readme)
+
+```r
+devtools::install_github("nuaquilue/medLDM")
+```
+
