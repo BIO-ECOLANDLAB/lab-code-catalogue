@@ -14,6 +14,7 @@ Code can remain in its original personal, project or lab repository. Links do no
 - Fire and disturbance ecology
 - Restoration and rewilding
 - Global change and scenario modelling
+- Evidence synthesis and knowledge integration
 - General analytical tools
 
 ## Registered resources
@@ -33,3 +34,15 @@ R package for spatially explicit simulation of wildfires, land-cover change, for
 devtools::install_github("nuaquilue/medLDM")
 ```
 
+
+### Evidence synthesis and knowledge integration
+
+#### [Sci2DB — Science to database](https://github.com/BIO-ECOLANDLAB/lab-code-catalogue/issues/1)
+
+Python tool for screening scientific evidence against human-defined inclusion criteria using large language models, checked textual quotations, explicit decision rules and auditable records.
+
+- **Author:** Geanderson Ambrosio
+- **Language:** Python 3.13
+- **Version:** 0.1.0
+- **Access:** [Private repository](https://github.com/Geambrosio/Sci2DB-release); access on request from the author.
+- **Status:** Under development, not yet validated. Methods paper in preparation; public release and citable archive planned at submission, according to the author.
