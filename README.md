@@ -46,3 +46,13 @@ Python tool for screening scientific evidence against human-defined inclusion cr
 - **Version:** 0.1.0
 - **Access:** [Private repository](https://github.com/Geambrosio/Sci2DB-release); access on request from the author.
 - **Status:** Under development, not yet validated. Methods paper in preparation; public release and citable archive planned at submission, according to the author.
+
+### Species distribution and population modelling
+
+#### [EBBA Live](https://github.com/BIO-ECOLANDLAB/lab-code-catalogue/issues/2)
+
+Tool for mapping breeding bird distributions and their changes at 10 km resolution using European bird monitoring data.
+
+- **Author or maintainer:** [Guillem Pocull](https://github.com/GuillemPocull)
+- **Access:** Private repository; access on request from the author.
+- **Scientific reference (provided by author):** [10.1111/cobi.70268](https://doi.org/10.1111/cobi.70268)
